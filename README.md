@@ -21,10 +21,10 @@
 - [x] **Chapter 4:** 테스트 코드 작성하기 (JUnit5, AssertJ)
 - [x] **Chapter 5:** 데이터베이스 연동 및 JPA의 이해 (엔티티 매핑, 영속성 컨텍스트)
 - [x] **Chapter 6:** 블로그 API 만들기 (REST API, CRUD 구현)
-- [ ] **Chapter 7:** 블로그 화면 구성하기 (Thymeleaf 활용)
-- [ ] **Chapter 8:** 스프링 시큐리티로 폼 로그인 및 회원가입 구현
-- [ ] **Chapter 9:** JWT 토큰 기반 API 인증 구현
-- [ ] **Chapter 10:** OAuth2를 활용한 구글 소셜 로그인 구현
+- [x] **Chapter 7:** 블로그 화면 구성하기 (Thymeleaf 활용)
+- [x] **Chapter 8:** 스프링 시큐리티로 폼 로그인 및 회원가입 구현
+- [x] **Chapter 9:** JWT 토큰 기반 API 인증 구현
+- [x] **Chapter 10:** OAuth2를 활용한 구글 소셜 로그인 구현
 - [ ] **Chapter 11~12:** AWS EC2 배포 및 GitHub Actions 기반 CI/CD 구축
 
 ## 커밋 컨벤션 (Commit Rules)
